@@ -1,0 +1,506 @@
+:root {
+    --pink: #f14e95;
+    --bg: #0a0a0a;
+    --shadow: 0 2px 2px rgba(0 0 0/ 0.5);
+}
+
+body {
+    font-size: 1.2rem;
+    font-family: "Work Sans", sans-serif;
+    min-height: 2000px;
+}
+
+/* membuat background */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(img/10972.jpg);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+    filter: sepia(50%);
+}
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+}
+
+.hero h1,
+.hero h4,
+.hero p {
+    text-shadow: var(--shadow);
+}
+
+.hero h1 {
+    font-family: "Sacramento", cursive;
+    font-size: 6rem;
+}
+
+.hero h4 {
+    font-size: 1.6rem;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+.hero a {
+    color: var(--pink);
+    background-color: white;
+    box-shadow: var(--shadow);
+}
+
+.hero a:hover {
+    background-color: var(--pink);
+    color: white;
+}
+
+.mynavbar {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    backdrop-filter: blur(4px);
+}
+
+.mynavbar .offcanvas {
+    height: 100vh;
+}
+
+.mynavbar .navbar-brand {
+    font-family: "Sacramento", cursive;
+    font-size: 3.0rem;
+}
+
+.mynavbar .offcanvas-title {
+    font-family: "Sacramento", cursive;
+    font-size: 3.0rem;
+}
+
+.mynavbar .nav-link {
+    text-transform: uppercase;
+}
+
+.Home {
+    background-image: url(img/canva-pink-pastel-floral-aesthetic-watercolor-background-instagram-story-Zvc539R9JOo.jpg);
+    background-size: cover;
+    min-height: 100vh;
+    margin-top: -6rem;
+    padding-top: 15rem;
+    padding-bottom: 5rem;
+}
+
+.Home h2,
+.info h2,
+.Story h2,
+.Gallery h2,
+.RSVP h2,
+.Gift h2 {
+    font-family: "Sacramento", cursive;
+    font-size: 5rem;
+    color: var(--pink);
+    font-weight: bold;
+}
+
+.Home h3 {
+    font-size: 2rem;
+    color: #444;
+    margin-bottom: 1rem;
+}
+
+.Home p {
+    font-size: 1.5rem;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.Home .couple {
+    margin-top: 100px;
+}
+
+.Home .couple h3 {
+    font-size: 2.5rem;
+    color: var(--pink);
+    font-family: "sacramento", cursive;
+}
+
+.Home .couple image {
+    width: 100%;
+}
+
+.Home .Heart {
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    display: flex;
+    border-radius: 50%;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) translateY(65px);
+
+}
+
+.Home .Heart i {
+    margin: auto;
+    color: var(--pink);
+}
+
+.info {
+    background-color: var(--bg);
+    color: white;
+    padding-top: 6rem;
+    padding-bottom: 10rem;
+
+}
+
+.info .location {
+    font-size: 1.1rem;
+}
+
+.info .Description {
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.info .card {
+    background-color: rgb(255, 255, 255, 0.2) !important;
+    color: white !important;
+    border: 1px solid #999;
+}
+
+.info .card-header {
+    border-bottom: 1px solid #999;
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+}
+
+.info .card-body {
+    font-size: 0.9rem;
+}
+
+.info .card-footer {
+    border-top: 1px solid #999;
+    font-size: 0.9rem;
+    text-align: center;
+    font-weight: 300;
+}
+
+.Story,
+.Gallery,
+.RSVP,
+.Gift {
+    padding-top: 10rem;
+    padding-bottom: 8rem;
+}
+
+.Story span,
+.Gallery span,
+.Gift {
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    color: #666;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.Story p,
+.Gallery p,
+.RSVP p,
+.Gift p {
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.timeline {
+    list-style: none;
+    padding: 1.4rem 0;
+    margin-top: 1rem;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    top: 0;
+    bottom: 0;
+    position: absolute;
+    width: 1px;
+    background-color: #999;
+    left: 50%;
+}
+
+.timeline li {
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.timeline li::before,
+.timeline li::after {
+    content: "";
+    display: table;
+}
+
+.timeline li::after {
+    clear: both;
+}
+
+.timeline li .timeline-image {
+    width: 160px;
+    height: 160px;
+    background-color: #ccc;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.timeline li .timeline-panel {
+    width: 38%;
+    float: left;
+    border: 1px solid #ccc;
+    padding: 1.5rem;
+    position: relative;
+    border-radius: 10px;
+}
+
+.timeline li .timeline-panel::before {
+    content: "";
+    display: inline-block;
+    position: absolute;
+    border-top: 15px solid transparent;
+    border-left: 15px solid #ccc;
+    border-right: 0 solid #ccc;
+    border-bottom: solid transparent;
+    top: 20px;
+    right: -15px;
+}
+
+.timeline li .timeline-panel::after {
+    content: "";
+    display: inline-block;
+    position: absolute;
+    border-top: 14px solid transparent;
+    border-left: 14px solid white;
+    border-right: 0 solid white;
+    border-bottom: solid transparent;
+    top: 21px;
+    right: -14px;
+}
+
+.timeline li.timeline-inverted .timeline-panel {
+    float: right;
+}
+
+.timeline li.timeline-inverted .timeline-panel::before {
+    border-left-width: 0;
+    border-right-width: 15px;
+    left: -15px;
+    right: auto;
+}
+
+.timeline li.timeline-inverted .timeline-panel::after {
+    border-left-width: 0;
+    border-right-width: 14px;
+    left: -14px;
+    right: auto;
+}
+
+.Gallery {
+    background-color: #eceaea;
+}
+
+
+.RSVP {
+    background-color: var(--bg);
+}
+
+.RSVP h2 {
+    font-size: 4.5rem;
+}
+
+.RSVP p {
+    color: white;
+}
+
+.RSVP .form-label {
+    color: white;
+}
+
+.RSVP button {
+    background-color: var(--pink);
+    color: white;
+    border: none;
+}
+
+.RSVP button:hover {
+    background-color: white;
+    color: var(--pink);
+    border: 1px solid var(--pink);
+}
+
+.Gift h2 {
+    font-size: 2.5rem;
+}
+
+footer {
+    background-color: rgb(218, 212, 212);
+    color: rgb(112, 110, 110);
+    padding: 3rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--bg);
+
+}
+
+footer li {
+    list-style: none;
+    display: inline;
+    margin: 0.5rem;
+}
+
+.audio-icon-wrapper {
+    width: 4rem;
+    height: 4rem;
+    font-size: 4rem;
+    position: fixed;
+    bottom: 2.5rem;
+    right: 2.5rem;
+    cursor: pointer;
+    color: var(--pink);
+    opacity: 0.5;
+    mix-blend-mode: difference;
+    animation: rotating 4s linear infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+}
+
+@keyframes rotating {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+
+/* Responsip untuk media query */
+/* setting gambar love */
+@media (max-width: 1200px) {
+    .Home .Heart {
+        transform: translateX(-50%) translateY(45px);
+    }
+}
+
+/* laptop */
+@media (max-width: 992px) {
+    html {
+        font-size: 75%;
+    }
+
+    .simply-countdown>.simply-section {
+        padding: 70px;
+    }
+
+    .Home .Heart {
+        display: none;
+    }
+
+    .timeline::before {
+        left: 60px;
+    }
+
+    .timeline li .timeline-image {
+        left: 15px;
+        margin-left: 45px;
+        top: 16px;
+    }
+
+    .timeline li .timeline-panel {
+        width: calc(100% - 200px);
+        float: right;
+    }
+
+    .timeline li .timeline-panel::before {
+        border-left-width: 0;
+        border-right-width: 15px;
+        left: -15px;
+        right: auto;
+    }
+
+    .timeline li .timeline-panel::after {
+        border-left-width: 0;
+        border-right-width: 14px;
+        left: -13px;
+        right: auto;
+    }
+
+
+}
+
+/* tablet */
+@media (max-width: 768px) {
+    html {
+        font-size: 65%;
+    }
+
+    .simply-countdown>.simply-section {
+        padding: 60px;
+        margin: 5px;
+    }
+
+
+    .mynavbar .nav-link {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .timeline li .timeline-image {
+        width: 140px;
+        height: 140px;
+    }
+}
+
+/* mobile */
+@media (max-width: 767px) {
+    html {
+        font-size: 50%;
+    }
+
+    .simply-countdown>.simply-section {
+        padding: 45px;
+        margin: 3px;
+    }
+
+    .timeline li .timeline-image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .timeline li .timeline-panel {
+        width: 70%;
+        transform: rotateX(-20px);
+    }
+
+    .timeline li .timeline-panel::before {
+        top: 30px;
+    }
+
+    .timeline li .timeline-panel::after {
+        top: 31px;
+    }
+}
